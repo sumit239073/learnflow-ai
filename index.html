@@ -10,6 +10,20 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <script>
+        // Immediate fallback in head so inline onclick="launchApp()" NEVER fails regardless of load timing/bundling
+        window.launchApp = window.launchApp || function() {
+            var landing = document.getElementById('landing-view');
+            var app = document.getElementById('app-view');
+            if (landing && app) {
+                app.style.display = 'block';
+                app.classList.remove('hidden');
+                app.style.opacity = '1';
+                landing.style.display = 'none';
+            }
+        };
+    </script>
 </head>
 
 <body>
