@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script src="app.js" defer></script>
+    <script type="module" src="app.js"></script>
     <script>
         // Immediate fallback in head so inline onclick="launchApp()" NEVER fails regardless of load timing/bundling
         window.launchApp = window.launchApp || function() {
@@ -392,7 +392,6 @@
     </div> <!-- End app-container -->
     </div> <!-- End app-view -->
 
-    <script src="app.js"></script>
 </body>
 
 </html>
