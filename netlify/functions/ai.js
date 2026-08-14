@@ -1,5 +1,3 @@
-const Groq = require('groq-sdk');
-
 // CORS Headers helper
 const corsHeaders = {
     'Access-Control-Allow-Origin': '*',
@@ -114,25 +112,34 @@ exports.handler = async (event, context) => {
             throw new Error("Missing GROQ_API_KEY environment variable in Netlify");
         }
 
-        // Initialize Groq client inside handler (required for Netlify Functions)
-        const groq = new Groq({
-            apiKey: apiKey
+        // Call Groq API directly using native fetch (No npm package dependency required for manual zip upload)
+        const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+            method: 'POST',
+            headers: {
+                'Authorization': `Bearer ${apiKey}`,
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                messages: [
+                    { role: "system", content: systemContent },
+                    { role: "user", content: userInput }
+                ],
+                model: MODEL,
+                temperature: 0.3,
+                max_tokens: 1000,
+                top_p: 0.9,
+                stream: false
+            })
         });
 
-        // Call Groq
-        const chatCompletion = await groq.chat.completions.create({
-            messages: [
-                { role: "system", content: systemContent },
-                { role: "user", content: userInput }
-            ],
-            model: MODEL,
-            temperature: 0.3,
-            max_tokens: 1000, // Slightly higher buffer
-            top_p: 0.9,
-            stream: false
-        });
+        if (!response.ok) {
+            const errBody = await response.text();
+            console.error("Groq API HTTP Error:", response.status, errBody);
+            throw new Error(`Groq API responded with status ${response.status}: ${errBody}`);
+        }
 
-        const output = chatCompletion.choices[0].message.content || "";
+        const completion = await response.json();
+        const output = completion.choices[0]?.message?.content || "";
 
         return {
             statusCode: 200,
