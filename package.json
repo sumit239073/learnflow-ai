@@ -1,0 +1,23 @@
+{
+  "name": "learnflow-ai",
+  "version": "1.0.0",
+  "description": "AI-powered learning assistant",
+  "scripts": {
+    "dev": "vite",
+    "server": ".venv\\Scripts\\python server.py",
+    "start": "concurrently \"npm run server\" \"npm run dev\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "groq-sdk": "^0.37.0",
+    "node-fetch": "^3.3.2"
+  }
+}

@@ -1,0 +1,23 @@
+Status: 200
+Is Fallback: false
+Output: Let's break it down step by step!
+
+**Step 1: What makes the sky look blue?**
+
+The short answer is that the sky appears blue because of a thing called scattering. When sunlight enters Earth's atmosphere, it encounters tiny molecules of gases like nitrogen and oxygen. These molecules scatter the light in all directions.
+
+**Step 2: Why do these molecules scatter light?**
+
+These molecules are really small, so they don't absorb or block the light like bigger objects would. Instead, they bounce the shorter, blue wavelengths around in every direction. This is because the smaller molecules are more effective at scattering the shorter wavelengths of light.
+
+**Step 3: What happens to the longer wavelengths?**
+
+The longer wavelengths of light, like red and orange, don't get scattered as much by these tiny molecules. Instead, they keep traveling in a straight line until they hit something bigger, like a cloud or a mountain. That's why we often see more reds and oranges during sunrise and sunset when the sun's rays have to travel longer distances through the atmosphere.
+
+**Common mistake:** Some people might think that the blue color comes from the Earth itself reflecting off the sky. But it's actually the scattering of sunlight by the tiny molecules in the atmosphere that makes the sky appear blue!
+
+**Example:** Imagine you're playing a game where you throw a handful of different colored balls (red, orange, yellow, green, and blue) into a big jar filled with tiny marbles. The smaller marbles will scatter the blue and shorter-wavelength balls around the jar, making them more visible to your eyes. Meanwhile, the longer-wavelength balls (like red and orange) will just keep bouncing off the sides of the jar before coming to rest. That's roughly what's happening when sunlight enters our atmosphere!
+
+Now, you might be wondering why we don't see a big blue ball in the sky during the day. Well, that's because the scattering effect is happening all around us, but our eyes are adapted to average out the scattered light and perceive it as a consistent blue color. Make sense?
+
+That's a basic overview of why the sky appears blue!

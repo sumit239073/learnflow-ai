@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnFlow AI</title>
+    <meta name="description" content="AI-powered learning and developer productivity tool.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Landing Page View -->
+    <div id="landing-view">
+        <nav class="lp-nav">
+            <div class="logo-area">
+                <div class="logo-icon small">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M4 12C4 16.4183 7.58172 20 12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12Z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            opacity="0.5" />
+                        <path
+                            d="M12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8Z"
+                            fill="currentColor" />
+                        <path d="M22 12H18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M6 12H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M12 6V2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M12 22V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </div>
+                <span class="logo-text">LearnFlow AI</span>
+            </div>
+            <div class="lp-links">
+                <a href="#audience">Who is it for?</a>
+                <a href="#preview">Preview</a>
+                <button class="primary-btn small" id="btn-launch-app-nav" onclick="launchApp()">Launch App</button>
+            </div>
+        </nav>
+
+        <header class="lp-hero">
+            <h1 class="hero-title">Master Complexity.<br>Learn Faster.</h1>
+            <p class="hero-sub">The all-in-one AI companion for developers who want to understand code, not just copy
+                it.</p>
+            <div class="hero-actions">
+                <button class="primary-btn large" id="btn-launch-hero" onclick="launchApp()">Launch App</button>
+                <button class="secondary-btn large" id="btn-how-it-works">See How It Works</button>
+            </div>
+        </header>
+
+        <section id="audience" class="lp-section">
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="emoji-icon">🎓</div>
+                    <h3>For Students</h3>
+                    <p>Ace your exams by turning complex lectures into simple, digestible summaries.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="emoji-icon">💻</div>
+                    <h3>For Developers</h3>
+                    <p>Debug faster with senior-level code analysis and logic breakdowns.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="emoji-icon">🧠</div>
+                    <h3>For Self-Learners</h3>
+                    <p>Build your own structured curriculum with custom AI-generated roadmaps.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="preview" class="lp-section alt-bg">
+            <div class="preview-container">
+                <div class="preview-text">
+                    <h2 class="section-title">Built for Flow State</h2>
+                    <p>A distraction-free interface designed to keep you focused on learning.</p>
+                </div>
+                <!-- CSS Mockup -->
+                <div class="app-mockup">
+                    <div class="mockup-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-sidebar">
+                            <div class="mock-nav-item active">
+                                <span class="mock-icon"></span>
+                                <span class="mock-line w-50"></span>
+                            </div>
+                            <div class="mock-nav-item">
+                                <span class="mock-icon"></span>
+                                <span class="mock-line w-70"></span>
+                            </div>
+                            <div class="mock-nav-item">
+                                <span class="mock-icon"></span>
+                                <span class="mock-line w-60"></span>
+                            </div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="mockup-hero">
+                                <div class="mock-title"></div>
+                                <div class="mock-text-block">
+                                    <div class="mock-line w-80"></div>
+                                    <div class="mock-line w-60"></div>
+                                    <div class="mock-line w-40"></div>
+                                </div>
+                            </div>
+                            <div class="mockup-input">
+                                <span class="mock-placeholder">Paste code or concept...</span>
+                                <div class="mock-btn"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="lp-section">
+            <h2 class="section-title">Everything inside</h2>
+            <div class="lp-grid">
+                <div class="lp-card">
+                    <span class="icon">💡</span>
+                    <h3>Smart Explainer</h3>
+                    <p>Simplify complex concepts instantly.</p>
+                </div>
+                <div class="lp-card">
+                    <span class="icon">🗺️</span>
+                    <h3>Path Generator</h3>
+                    <p>Create custom learning roadmaps.</p>
+                </div>
+                <div class="lp-card">
+                    <span class="icon">💻</span>
+                    <h3>Code Analysis</h3>
+                    <p>Understand logic behind the code.</p>
+                </div>
+                <div class="lp-card">
+                    <span class="icon">📚</span>
+                    <h3>Knowledge Base</h3>
+                    <p>Save and organize your library.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="lp-footer">
+            <h2 class="footer-cta">Ready to level up?</h2>
+            <button class="primary-btn large" id="btn-launch-footer" onclick="launchApp()">Start Learning Now</button>
+            <p class="copyright">&copy; 2026 LearnFlow AI. Built better.</p>
+        </footer>
+    </div>
+
+    <!-- Main App View (Hidden by default) -->
+    <div id="app-view" class="hidden">
+        <div class="app-container">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <div class="logo-area">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M4 12C4 16.4183 7.58172 20 12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12Z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                opacity="0.5" />
+                            <path
+                                d="M12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8Z"
+                                fill="currentColor" />
+                            <path d="M22 12H18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <path d="M6 12H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <path d="M12 6V2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <path d="M12 22V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <span class="logo-text">LearnFlow AI</span>
+                </div>
+
+                <ul class="nav-links">
+                    <li class="nav-item active" data-mode="explainer">
+                        <span class="icon">💡</span>
+                        <span class="label">Smart Explainer</span>
+                    </li>
+                    <li class="nav-item" data-mode="roadmap">
+                        <span class="icon">🗺️</span>
+                        <span class="label">Path Generator</span>
+                    </li>
+                    <li class="nav-item" data-mode="code">
+                        <span class="icon">💻</span>
+                        <span class="label">Code Understanding</span>
+                    </li>
+                    <li class="nav-item" data-mode="knowledge">
+                        <span class="icon">📚</span>
+                        <span class="label">Knowledge</span>
+                    </li>
+                </ul>
+
+                <div class="user-profile">
+                    <div class="avatar">U</div>
+                    <div class="user-info">
+                        <span class="name">Guest User</span>
+                        <span class="status">Free Tier</span>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <!-- Header -->
+                <header class="top-bar">
+                    <button class="icon-btn mobile-menu-btn" id="btn-mobile-menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M3 12h18M3 6h18M3 18h18" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <h1 id="page-title">Smart Explainer</h1>
+                    <div class="actions">
+
+                    </div>
+                </header>
+
+                <!-- Views -->
+                <div class="content-wrapper">
+
+                    <!-- 1. Smart Explainer View -->
+                    <section id="view-explainer" class="view active-view">
+                        <div class="input-card">
+                            <div class="card-header">
+                                <h2>Explain a Concept</h2>
+                                <p>Paste code, errors, or text to get a simple explanation.</p>
+                            </div>
+                            <div class="input-group">
+                                <label for="explainer-level">I am a:</label>
+                                <select id="explainer-level" class="styled-select">
+                                    <option value="beginner">Beginner</option>
+                                    <option value="intermediate" selected>Intermediate</option>
+                                    <option value="expert">Expert</option>
+                                </select>
+                            </div>
+                            <textarea id="explainer-input" placeholder="Paste your code or concept here..."
+                                class="styled-textarea"></textarea>
+                            <div class="action-row">
+                                <button class="primary-btn" id="btn-explain">
+                                    <span class="btn-text">Explain with AI</span>
+                                    <div class="btn-glow"></div>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="output-area hidden" id="explainer-output">
+                            <div class="loading-indicator hidden">
+                                <div class="spinner"></div>
+                                <span>Analyzing...</span>
+                            </div>
+                            <div class="result-content markdown-body"></div>
+                            <div class="result-actions">
+                                <div class="smart-actions" style="margin-right: auto; display: flex; gap: 8px;">
+                                    <button class="secondary-btn small" id="btn-simplify" title="Make it simpler">📉
+                                        Simplify</button>
+                                    <button class="secondary-btn small" id="btn-deepen" title="Go deeper">📈 Deep
+                                        Dive</button>
+                                </div>
+                                <button class="secondary-btn save-btn">Save to Knowledge</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 2. Learning Path Generator View -->
+                    <section id="view-roadmap" class="view">
+                        <div class="input-card">
+                            <div class="card-header">
+                                <h2>Generate Learning Path</h2>
+                                <p>Define your goal and get a structured roadmap.</p>
+                            </div>
+                            <div class="input-group">
+                                <label for="roadmap-goal">I want to learn:</label>
+                                <input type="text" id="roadmap-goal"
+                                    placeholder="e.g. React, Python for Data Science..." class="styled-input">
+                            </div>
+                            <div class="input-group">
+                                <label for="roadmap-level">Current Level:</label>
+                                <div class="segment-control">
+                                    <button class="segment active" data-value="beginner">Beginner</button>
+                                    <button class="segment" data-value="intermediate">Intermediate</button>
+                                    <button class="segment" data-value="advanced">Advanced</button>
+                                </div>
+                            </div>
+                            <div class="action-row">
+                                <button class="primary-btn" id="btn-generate-path">Generate Roadmap</button>
+                            </div>
+                        </div>
+                        <div class="output-area hidden" id="roadmap-output">
+                            <div class="timeline-container"></div>
+                            <div class="result-actions">
+                                <button class="secondary-btn save-btn">Save Roadmap</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 3. Code Understanding View -->
+                    <section id="view-code" class="view">
+                        <div class="split-layout">
+                            <div class="left-panel">
+                                <div class="input-card fill-height">
+                                    <div class="card-header">
+                                        <h2>Code Input</h2>
+                                    </div>
+                                    <textarea id="code-input" placeholder="Paste your code snippet here..."
+                                        class="code-textarea"></textarea>
+                                    <button class="primary-btn full-width" id="btn-analyze-code">Analyze Code</button>
+                                </div>
+                            </div>
+                            <div class="right-panel">
+                                <div class="output-card fill-height">
+                                    <div class="card-header">
+                                        <h2>Analysis</h2>
+                                    </div>
+                                    <div id="code-analysis-output" class="scrollable-content">
+                                        <div class="placeholder-state">
+                                            <span>Analysis will appear here</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-footer">
+                                        <button class="secondary-btn save-btn" disabled>Save Analysis</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 4. Knowledge Organizer View -->
+                    <section id="view-knowledge" class="view">
+                        <div class="split-layout full-height-view">
+                            <!-- Sidebar: List -->
+                            <div class="kb-sidebar">
+                                <div class="kb-header">
+                                    <div class="search-box">
+                                        <span class="search-icon">🔍</span>
+                                        <input type="text" id="kb-search" placeholder="Search knowledge..."
+                                            class="search-input">
+                                    </div>
+                                </div>
+                                <div class="kb-list" id="knowledge-list">
+                                    <!-- Items injected here -->
+                                </div>
+                            </div>
+
+                            <!-- Main: Detail View -->
+                            <div class="kb-detail" id="knowledge-detail">
+                                <div class="empty-state" id="knowledge-empty-state">
+                                    <span class="placeholder-icon">👈</span>
+                                    <h3>Select an item</h3>
+                                    <p>Choose a saved item from the list to view details.</p>
+                                </div>
+                                <div class="detail-content hidden" id="detail-content-area">
+                                    <div class="detail-header">
+                                        <div class="detail-meta">
+                                            <span class="badge" id="detail-type">Type</span>
+                                            <span class="date" id="detail-date">Date</span>
+                                        </div>
+                                        <div class="detail-actions">
+                                            <button class="icon-btn" id="btn-copy" title="Copy Content">📋</button>
+                                            <button class="icon-btn" id="btn-delete" title="Delete Item">🗑️</button>
+                                        </div>
+                                    </div>
+                                    <h1 id="detail-title">Title</h1>
+                                    <div class="markdown-body" id="detail-body">
+                                        <!-- Content -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+            </main>
+        </div>
+
+    </div> <!-- End app-container -->
+    </div> <!-- End app-view -->
+
+    <script src="app.js"></script>
+</body>
+
+</html>

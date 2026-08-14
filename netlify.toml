@@ -1,0 +1,24 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+[dev]
+  command = "npm start"
+  port = 8888
+  targetPort = 5173
+
+# IMPORTANT: API redirect MUST come before the catch-all SPA redirect
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Handle SPA routing (redirect all non-asset paths to index.html)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
