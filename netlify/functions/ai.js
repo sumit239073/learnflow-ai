@@ -110,7 +110,8 @@ exports.handler = async (event, context) => {
         const apiKey = process.env.GROQ_API_KEY;
 
         if (!apiKey || apiKey === '') {
-            throw new Error("Missing GROQ_API_KEY");
+            console.error("GROQ_API_KEY environment variable is not set in Netlify dashboard.");
+            throw new Error("Missing GROQ_API_KEY environment variable in Netlify");
         }
 
         // Initialize Groq client inside handler (required for Netlify Functions)
@@ -154,13 +155,13 @@ exports.handler = async (event, context) => {
 
         // Return explicit error structure
         return {
-            statusCode: 200, // Return 200 so frontend handles it gracefully
+            statusCode: 500,
             headers: {
                 ...corsHeaders,
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                success: true,
+                success: false,
                 response: fallbackText,
                 isFallback: true,
                 error: error.message
